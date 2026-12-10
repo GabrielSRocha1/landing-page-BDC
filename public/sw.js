@@ -6,7 +6,7 @@
    Ao publicar uma nova versão, altere VERSION para invalidar os caches antigos.
 */
 
-const VERSION = 'v1.2.0';
+const VERSION = 'v1.2.1';
 const CORE_CACHE = 'bdc-core-' + VERSION;
 const RUNTIME_CACHE = 'bdc-runtime-' + VERSION;
 
